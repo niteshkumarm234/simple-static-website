@@ -2,74 +2,133 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Simple Website</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            text-align: center;
-        }
-        header {
-            background-color: #333;
-            color: white;
-            padding: 20px;
-        }
-        nav {
-            background-color: #555;
-            padding: 10px;
-        }
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-        }
-        section {
-            padding: 40px;
-        }
-        footer {
-            background-color: #333;
-            color: white;
-            padding: 15px;
-            position: fixed;
-            width: 100%;
-            bottom: 0;
-        }
-        button {
-            padding: 10px 20px;
-            background-color: #007BFF;
-            border: none;
-            color: white;
-            cursor: pointer;
-            border-radius: 5px;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-    </style>
+    <title>TechSolutions - Software Development & Cloud Services</title>
+    <meta name="description" content="TechSolutions provides expert software development and cloud services to help your business grow.">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
 <header>
-    <h1>Welcome to My Website</h1>
-    <p>This is a simple static HTML page</p>
+    <div class="header-container">
+        <div class="logo">Tech<span>Solutions</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="software-development.html">Software Development</a></li>
+                <li><a href="cloud-services.html">Cloud Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
 </header>
 
-<nav>
-    <a href="#">Home</a>
-    <a href="#">About</a>
-    <a href="#">Contact</a>
-</nav>
+<section class="hero">
+    <h1>Building Digital Solutions for Tomorrow</h1>
+    <p>We specialize in custom software development and cloud services that drive business growth and innovation.</p>
+    <a href="contact.html" class="btn btn-primary">Get Started</a>
+    <a href="#services" class="btn btn-secondary">Our Services</a>
+</section>
 
-<section>
-    <h2>About This Page</h2>
-    <p>This website is built using only HTML and CSS. No backend, no database — just a static page.</p>
-    <button onclick="alert('Hello! You clicked the button.')">Click Me</button>
+<section class="section" id="services">
+    <div class="section-title">
+        <h2>Our Services</h2>
+        <p>We offer comprehensive technology solutions tailored to your business needs</p>
+    </div>
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="icon">💻</div>
+            <h3>Software Development</h3>
+            <p>Custom software solutions designed to streamline your operations and boost productivity. From web apps to enterprise systems.</p>
+            <a href="software-development.html" class="learn-more">Learn More →</a>
+        </div>
+        <div class="service-card">
+            <div class="icon">☁️</div>
+            <h3>Cloud Services</h3>
+            <p>Scalable cloud infrastructure and migration services to modernize your business and reduce operational costs.</p>
+            <a href="cloud-services.html" class="learn-more">Learn More →</a>
+        </div>
+        <div class="service-card">
+            <div class="icon">🔧</div>
+            <h3>Maintenance & Support</h3>
+            <p>24/7 technical support and maintenance services to keep your systems running smoothly and securely.</p>
+            <a href="contact.html" class="learn-more">Contact Us →</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background: white;">
+    <div class="section-title">
+        <h2>Why Choose Us</h2>
+        <p>We deliver results that matter to your business</p>
+    </div>
+    <div class="about-content">
+        <div class="about-text">
+            <h3>Your Trusted Technology Partner</h3>
+            <p>With years of experience in software development and cloud solutions, we help businesses transform their operations through innovative technology.</p>
+            <p>Our team of skilled developers and cloud architects work closely with you to understand your unique challenges and deliver solutions that drive real results.</p>
+            <ul class="features-list">
+                <li>Experienced team of certified professionals</li>
+                <li>Agile development methodology</li>
+                <li>Transparent communication and reporting</li>
+                <li>Post-deployment support and maintenance</li>
+                <li>Competitive pricing with flexible engagement models</li>
+            </ul>
+        </div>
+        <div class="about-stats">
+            <div class="stat-box">
+                <h4>100+</h4>
+                <p>Projects Delivered</p>
+            </div>
+            <div class="stat-box">
+                <h4>50+</h4>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-box">
+                <h4>10+</h4>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-box">
+                <h4>24/7</h4>
+                <p>Support Available</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-title">
+        <h2>Ready to Get Started?</h2>
+        <p>Let's discuss how we can help transform your business</p>
+    </div>
+    <div style="text-align: center;">
+        <a href="contact.html" class="btn btn-primary">Contact Us Today</a>
+    </div>
 </section>
 
 <footer>
-    <p>© 2026 My Simple Website</p>
+    <div class="footer-container">
+        <div class="footer-section">
+            <h4>TechSolutions</h4>
+            <p>Empowering businesses with innovative software solutions and reliable cloud services since 2014.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Services</h4>
+            <a href="software-development.html">Software Development</a>
+            <a href="cloud-services.html">Cloud Services</a>
+            <a href="contact.html">Consulting</a>
+        </div>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>123 Tech Street, Silicon Valley</p>
+            <p>CA 94000, USA</p>
+            <p>info@techsolutions.com</p>
+            <p>+1 (555) 123-4567</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 TechSolutions. All rights reserved.</p>
+    </div>
 </footer>
 
 </body>

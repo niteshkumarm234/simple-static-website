@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - TechSolutions</title>
+    <meta name="description" content="Get in touch with TechSolutions for software development and cloud services inquiries.">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">Tech<span>Solutions</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="software-development.html">Software Development</a></li>
+                <li><a href="cloud-services.html">Cloud Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="page-header">
+    <h1>Contact Us</h1>
+    <p>Get in touch with our team to discuss your project</p>
+</section>
+
+<section class="section">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p style="color: #666; margin-bottom: 30px;">We'd love to hear from you. Reach out to us using any of the methods below.</p>
+
+            <div class="contact-item">
+                <div class="icon">📍</div>
+                <div>
+                    <h4>Office Address</h4>
+                    <p>123 Tech Street<br>Silicon Valley, CA 94000<br>United States</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="icon">📧</div>
+                <div>
+                    <h4>Email</h4>
+                    <p>info@techsolutions.com<br>support@techsolutions.com</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="icon">📞</div>
+                <div>
+                    <h4>Phone</h4>
+                    <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="icon">🕐</div>
+                <div>
+                    <h4>Business Hours</h4>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM (PST)<br>Saturday - Sunday: Closed</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 30px; padding-top: 30px; border-top: 1px solid #eee;">
+                <h4 style="color: #1a1a2e; margin-bottom: 15px;">Follow Us</h4>
+                <div style="display: flex; gap: 15px;">
+                    <a href="#" style="width: 40px; height: 40px; background: #4fc3f7; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">in</a>
+                    <a href="#" style="width: 40px; height: 40px; background: #4fc3f7; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">X</a>
+                    <a href="#" style="width: 40px; height: 40px; background: #4fc3f7; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">f</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3>Send Us a Message</h3>
+            <p style="color: #666; margin-bottom: 30px;">Fill out the form below and we'll get back to you within 24 hours.</p>
+
+            <form action="#" method="POST">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" name="lastName" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Company Name</label>
+                    <input type="text" id="company" name="company">
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service Interested In</label>
+                    <select id="service" name="service">
+                        <option value="">Select a service</option>
+                        <option value="software-development">Software Development</option>
+                        <option value="cloud-services">Cloud Services</option>
+                        <option value="mobile-development">Mobile App Development</option>
+                        <option value="consulting">IT Consulting</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="budget">Project Budget</label>
+                    <select id="budget" name="budget">
+                        <option value="">Select budget range</option>
+                        <option value="5k-10k">$5,000 - $10,000</option>
+                        <option value="10k-25k">$10,000 - $25,000</option>
+                        <option value="25k-50k">$25,000 - $50,000</option>
+                        <option value="50k-100k">$50,000 - $100,000</option>
+                        <option value="100k+">$100,000+</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Project Details *</label>
+                    <textarea id="message" name="message" placeholder="Tell us about your project, goals, and timeline..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background: white; padding: 60px 20px;">
+    <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+        <p>Quick answers to common questions</p>
+    </div>
+    <div style="max-width: 800px; margin: 0 auto;">
+        <div style="background: #f8f9fa; padding: 25px; border-radius: 10px; margin-bottom: 20px;">
+            <h4 style="color: #1a1a2e; margin-bottom: 10px;">How do I get started with a project?</h4>
+            <p style="color: #666;">Simply fill out the contact form above or give us a call. We'll schedule a free consultation to discuss your requirements and provide a proposal.</p>
+        </div>
+        <div style="background: #f8f9fa; padding: 25px; border-radius: 10px; margin-bottom: 20px;">
+            <h4 style="color: #1a1a2e; margin-bottom: 10px;">What is your typical project timeline?</h4>
+            <p style="color: #666;">Project timelines vary based on scope and complexity. Small projects may take 4-8 weeks, while larger enterprise solutions can take several months. We'll provide a detailed timeline during the planning phase.</p>
+        </div>
+        <div style="background: #f8f9fa; padding: 25px; border-radius: 10px; margin-bottom: 20px;">
+            <h4 style="color: #1a1a2e; margin-bottom: 10px;">Do you provide ongoing support after project completion?</h4>
+            <p style="color: #666;">Yes, we offer various support and maintenance packages to ensure your software continues to run smoothly. We also provide 24/7 support for critical systems.</p>
+        </div>
+        <div style="background: #f8f9fa; padding: 25px; border-radius: 10px;">
+            <h4 style="color: #1a1a2e; margin-bottom: 10px;">Can you work with our existing team?</h4>
+            <p style="color: #666;">We offer flexible engagement models including dedicated teams, staff augmentation, and project-based work. We can seamlessly integrate with your existing development processes.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-section">
+            <h4>TechSolutions</h4>
+            <p>Empowering businesses with innovative software solutions and reliable cloud services since 2014.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Services</h4>
+            <a href="software-development.html">Software Development</a>
+            <a href="cloud-services.html">Cloud Services</a>
+            <a href="contact.html">Consulting</a>
+        </div>
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>123 Tech Street, Silicon Valley</p>
+            <p>CA 94000, USA</p>
+            <p>info@techsolutions.com</p>
+            <p>+1 (555) 123-4567</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 TechSolutions. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
